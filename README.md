@@ -2,10 +2,13 @@
 
 ## Danila T
 
-I work on the network behind [PIRS](https://pirs.host/en/) at [ESIMPSON](https://esimpson.org/). My focus is routing, DNS and cloud automation.
+**Director of [PIRS](https://pirs.host/en/)** at [ESIMPSON](https://esimpson.org/). I lead the team behind our cloud and dedicated servers in Europe. We build tools for network engineers and developers.
 
-- **[PIRS Check](https://pirs.host/check/)** compares how a site responds across mobile and fixed networks in Russia.
-- Our **[Terraform provider](https://github.com/pirs-host/terraform-provider-pirs)** provisions servers. Our **[Ansible collection](https://github.com/pirs-host/ansible-collection-cloud)** builds a live inventory.
-- My **[Domain Connect contribution](https://github.com/Domain-Connect/Templates/pull/3814)** automates DKIM, SPF and DMARC setup for PIRS Email.
+### PIRS projects
 
-<sub><samp><a href="https://github.com/pirs-host">@pirs-host</a> &nbsp; / &nbsp; <a href="https://pirs.host/developers/">api</a> &nbsp; / &nbsp; <a href="https://pirs.host/status/">status</a> &nbsp; / &nbsp; <a href="https://esimpson.org/">esimpson.org</a></samp></sub>
+- **[Terraform provider](https://github.com/pirs-host/terraform-provider-pirs)** · Provision servers, SSH keys and firewall rules in HCL.
+- **[Ansible collection](https://github.com/pirs-host/ansible-collection-cloud)** · Build a live inventory by region, project or tag.
+- **[PIRS Check](https://pirs.host/check/)** · Compare site reachability across mobile and fixed networks in Russia.
+- **[PIRS Email](https://pirs.host/developers/mail/)** · Send transactional email from your own domain over HTTP or SMTP.
+
+<sub><samp><a href="https://github.com/pirs-host">@pirs-host</a> &nbsp; / &nbsp; <a href="https://pirs.host/en/developers/">api</a> &nbsp; / &nbsp; <a href="https://pirs.host/en/status/">status</a> &nbsp; / &nbsp; <a href="https://esimpson.org/">esimpson.org</a></samp></sub>
