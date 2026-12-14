@@ -1,4 +1,4 @@
-<a href="https://github.com/pirs-host"><img align="right" width="56" height="56" alt="PIRS" src="https://avatars.githubusercontent.com/u/362103048?s=200&amp;v=4"></a>
+[![PIRS Host — Network engineering](./pirs-network.svg)](https://pirs.host/en/)
 
 ## Danila T
 
@@ -11,4 +11,4 @@
 - **[PIRS Check](https://pirs.host/check/)** · Compare site reachability across mobile and fixed networks in Russia.
 - **[PIRS Email](https://pirs.host/developers/mail/)** · Send transactional email from your own domain over HTTP or SMTP.
 
-<sub><samp><a href="https://github.com/pirs-host">@pirs-host</a> &nbsp; / &nbsp; <a href="https://pirs.host/en/developers/">api</a> &nbsp; / &nbsp; <a href="https://pirs.host/en/status/">status</a> &nbsp; / &nbsp; <a href="https://esimpson.org/">esimpson.org</a></samp></sub>
+[\@pirs-host](https://github.com/pirs-host) · [API docs](https://pirs.host/en/developers/) · [Status](https://pirs.host/en/status/) · [esimpson.org](https://esimpson.org/) · [По-русски](./README.ru.md)
