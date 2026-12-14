@@ -1,8 +1,6 @@
 [![PIRS Host — Network engineering](./pirs-network.svg)](https://pirs.host/en/)
 
-## Danila T
-
-**Director of [PIRS](https://pirs.host/en/)** at [ESIMPSON](https://esimpson.org/). I lead the team behind our cloud and dedicated servers in Europe. We build tools for network engineers and developers.
+**Director of [ESIMPSON LLC](https://esimpson.org/)**, the company behind [PIRS](https://pirs.host/en/). We operate cloud and dedicated servers in Europe and build tools for network engineers and developers.
 
 ### PIRS projects
 
