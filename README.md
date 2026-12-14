@@ -1,23 +1,11 @@
-<a href="https://pirs.host/en/">
-  <picture>
-    <source media="(max-width: 575px)" srcset="./mobile.svg">
-    <img src="./network.svg" width="100%" alt="Danila T · Network engineering at PIRS">
-  </picture>
-</a>
+<a href="https://github.com/pirs-host"><img align="right" width="56" height="56" alt="PIRS" src="https://avatars.githubusercontent.com/u/362103048?s=200&amp;v=4"></a>
 
-I work on routing and cloud infrastructure at [ESIMPSON](https://esimpson.org/), where we build [PIRS](https://pirs.host/en/).
+## Danila T
 
-A site can return `200 OK` on home broadband and time out on mobile data. We built [PIRS Check](https://pirs.host/check/) to compare reachability across mobile and fixed networks in different regions of Russia.
+I work on the network behind [PIRS](https://pirs.host/en/) at [ESIMPSON](https://esimpson.org/). My focus is routing, DNS and cloud automation.
 
-### Open source
+- **[PIRS Check](https://pirs.host/check/)** compares how a site responds across mobile and fixed networks in Russia.
+- Our **[Terraform provider](https://github.com/pirs-host/terraform-provider-pirs)** provisions servers. Our **[Ansible collection](https://github.com/pirs-host/ansible-collection-cloud)** builds a live inventory.
+- My **[Domain Connect contribution](https://github.com/Domain-Connect/Templates/pull/3814)** automates DKIM, SPF and DMARC setup for PIRS Email.
 
-**[Terraform provider](https://github.com/pirs-host/terraform-provider-pirs)** · Go  
-Provision PIRS servers and manage SSH keys, projects and firewall rules in HCL.
-
-**[Ansible collection](https://github.com/pirs-host/ansible-collection-cloud)** · Python  
-Use `pirs.cloud` to build a live inventory and target hosts by region, project or tag.
-
-**[Domain Connect](https://github.com/Domain-Connect/Templates/pull/3814)** · DNS  
-I contributed the `pirs.host/email` template to automate DKIM, SPF and DMARC setup for PIRS Email.
-
-[API docs](https://pirs.host/developers/) · [PIRS on GitHub](https://github.com/pirs-host) · [Status](https://pirs.host/status/)
+<sub><samp><a href="https://github.com/pirs-host">@pirs-host</a> &nbsp; / &nbsp; <a href="https://pirs.host/developers/">api</a> &nbsp; / &nbsp; <a href="https://pirs.host/status/">status</a> &nbsp; / &nbsp; <a href="https://esimpson.org/">esimpson.org</a></samp></sub>
