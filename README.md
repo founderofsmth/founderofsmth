@@ -1,4 +1,9 @@
-[![Danila T · Network engineering at PIRS](./network.svg)](https://pirs.host/en/)
+<a href="https://pirs.host/en/">
+  <picture>
+    <source media="(max-width: 575px)" srcset="./mobile.svg">
+    <img src="./network.svg" width="100%" alt="Danila T · Network engineering at PIRS">
+  </picture>
+</a>
 
 I work on routing and cloud infrastructure at [ESIMPSON](https://esimpson.org/), where we build [PIRS](https://pirs.host/en/).
 
@@ -13,6 +18,6 @@ Provision PIRS servers and manage SSH keys, projects and firewall rules in HCL.
 Use `pirs.cloud` to build a live inventory and target hosts by region, project or tag.
 
 **[Domain Connect](https://github.com/Domain-Connect/Templates/pull/3814)** · DNS  
-I contributed the `pirs.host/email` template so domain owners can set up email authentication without copying DNS records by hand.
+I contributed the `pirs.host/email` template to automate DKIM, SPF and DMARC setup for PIRS Email.
 
-[API reference](https://pirs.host/developers/) · [PIRS on GitHub](https://github.com/pirs-host) · [Service status](https://pirs.host/status/)
+[API docs](https://pirs.host/developers/) · [PIRS on GitHub](https://github.com/pirs-host) · [Status](https://pirs.host/status/)
